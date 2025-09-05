@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITWalksApi", "ITWalksApi\ITWalksApi.csproj", "{EBF5AA15-892E-4C13-BFE3-8CFA801D43B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITCamminataUI", "ITCamminataUI\ITCamminataUI.csproj", "{E4B5C941-8206-46FB-AB32-435327F06BA2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBF5AA15-892E-4C13-BFE3-8CFA801D43B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBF5AA15-892E-4C13-BFE3-8CFA801D43B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBF5AA15-892E-4C13-BFE3-8CFA801D43B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBF5AA15-892E-4C13-BFE3-8CFA801D43B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4B5C941-8206-46FB-AB32-435327F06BA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4B5C941-8206-46FB-AB32-435327F06BA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4B5C941-8206-46FB-AB32-435327F06BA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4B5C941-8206-46FB-AB32-435327F06BA2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A074256-4528-45E9-A6C3-D19AB27E6B4B}
+	EndGlobalSection
+EndGlobal

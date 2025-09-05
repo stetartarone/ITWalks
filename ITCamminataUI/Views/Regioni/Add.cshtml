@@ -1,0 +1,22 @@
+﻿@model ITCamminataUI.Models.AddRegionViewModel
+@{
+}
+
+<h1 class="mt-3">Aggiungi Regione</h1>
+<form method="post" class="mt-3">
+    <div class="mt-3">
+        <label class="form-label">Code</label>
+        <input type="text" class="form-control" asp-for="Code" />
+    </div>
+    <div class="mt-3">
+        <label class="form-label">Nome</label>
+        <input type="text" class="form-control" asp-for="Name" />
+    </div>
+    <div class="mt-3">
+        <label class="form-label">Image Url</label>
+        <input type="text" class="form-control" asp-for="RegionImageUrl" />
+    </div>
+    <div class="mt-3">
+        <button type="submit" class="btn btn-primary">Salva</button>
+    </div>
+</form>

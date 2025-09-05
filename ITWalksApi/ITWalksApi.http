@@ -1,0 +1,6 @@
+@ITWalksApi_HostAddress = http://localhost:5081
+
+GET {{ITWalksApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
